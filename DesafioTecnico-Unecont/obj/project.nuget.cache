@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ja6oB0oU+ag=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DEV_2\\source\\repos\\DesafioTecnico-Unecont\\DesafioTecnico-Unecont\\DesafioTecnico-Unecont.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DEV_2\\.nuget\\packages\\htmlagilitypack\\1.12.2\\htmlagilitypack.1.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}

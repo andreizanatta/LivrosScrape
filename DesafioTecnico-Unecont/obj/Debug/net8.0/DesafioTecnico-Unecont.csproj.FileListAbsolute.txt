@@ -1,0 +1,17 @@
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.csproj.AssemblyReference.cache
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.AssemblyInfoInputs.cache
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.AssemblyInfo.cs
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.csproj.CoreCompileInputs.cache
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\DesafioTecnico-Unecont.exe
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\DesafioTecnico-Unecont.deps.json
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\DesafioTecnico-Unecont.runtimeconfig.json
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\DesafioTecnico-Unecont.dll
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\DesafioTecnico-Unecont.pdb
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\bin\Debug\net8.0\HtmlAgilityPack.dll
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioT.AAD3BD72.Up2Date
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.dll
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\refint\DesafioTecnico-Unecont.dll
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.pdb
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\DesafioTecnico-Unecont.genruntimeconfig.cache
+C:\Users\DEV_2\source\repos\DesafioTecnico-Unecont\DesafioTecnico-Unecont\obj\Debug\net8.0\ref\DesafioTecnico-Unecont.dll

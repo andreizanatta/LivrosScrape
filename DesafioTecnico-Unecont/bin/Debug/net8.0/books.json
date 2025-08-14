@@ -1,0 +1,37 @@
+[
+  {
+    "Url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+    "Titulo": "A Year in Provence (Provence #1)",
+    "Preco": 56.88,
+    "NumeroEstrelas": 4,
+    "Categoria": "Travel"
+  },
+  {
+    "Url": "https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html",
+    "Titulo": "The Past Never Ends",
+    "Preco": 56.50,
+    "NumeroEstrelas": 4,
+    "Categoria": "Mystery"
+  },
+  {
+    "Url": "https://books.toscrape.com/catalogue/murder-at-the-42nd-street-library-raymond-ambler-1_624/index.html",
+    "Titulo": "Murder at the 42nd Street Library (Raymond Ambler #1)",
+    "Preco": 54.36,
+    "NumeroEstrelas": 4,
+    "Categoria": "Mystery"
+  },
+  {
+    "Url": "https://books.toscrape.com/catalogue/the-no-1-ladies-detective-agency-no-1-ladies-detective-agency-1_76/index.html",
+    "Titulo": "The No. 1 Ladies\u0027 Detective Agency (No. 1 Ladies\u0027 Detective Agency #1)",
+    "Preco": 57.70,
+    "NumeroEstrelas": 4,
+    "Categoria": "Mystery"
+  },
+  {
+    "Url": "https://books.toscrape.com/catalogue/a-flight-of-arrows-the-pathfinders-2_876/index.html",
+    "Titulo": "A Flight of Arrows (The Pathfinders #2)",
+    "Preco": 55.53,
+    "NumeroEstrelas": 5,
+    "Categoria": "Historical Fiction"
+  }
+]
